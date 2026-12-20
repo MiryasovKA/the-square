@@ -10,6 +10,9 @@ game.wasm
 game.data
 *.o
 
+# Runtime-библиотека SDL (копируется для запуска)
+SDL3.dll
+
 # Системное
 .DS_Store
 Thumbs.db
