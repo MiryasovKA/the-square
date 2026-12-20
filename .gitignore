@@ -1,0 +1,15 @@
+# Артефакты сборки
+program
+program.exe
+test
+test.exe
+game
+game.html
+game.js
+game.wasm
+game.data
+*.o
+
+# Системное
+.DS_Store
+Thumbs.db
