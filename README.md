@@ -65,7 +65,7 @@ docker build -t the-square .
 Сборка и тесты в контейнере:
 
 ```bat
-docker run --rm -v %cd%:/src -w /src the-square make program
+docker run --rm -v "$(pwd)":/src -w /src the-square make program
 docker run --rm -v %cd%:/src -w /src the-square make test
 ```
 
